@@ -1,0 +1,13 @@
+{
+ "name": "demo", "out_dir": "demo/out", "length": 12,
+ "music": {"file": "demo/music.wav", "start": 0},
+ "beats": [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5, 10.0, 10.5, 11.0, 11.5],
+ "fade_out": 1.0,
+ "lyrics": {"lrc": "demo/lyrics.lrc", "y": 0.5, "size": 46},
+ "shots": [
+  {"beats": 6, "layout": "strip", "grow": [0.4, 0.7], "src": [{"clip": "demo/clip1.mp4", "t": 1, "c": [0.5, 0.5]}]},
+  {"beats": 4, "layout": "duo", "src": [{"clip": "demo/clip1.mp4", "t": 4, "c": [0.5, 0.45]}, {"clip": "demo/clip2.mp4", "t": 2, "c": [0.5, 0.45]}]},
+  {"beats": 6, "layout": "pile", "hold": 0.45, "open": 0.95, "src": [{"clip": "demo/clip2.mp4", "t": 5}, {"clip": "demo/clip1.mp4", "t": 8}, {"clip": "demo/clip3.mp4", "t": 3, "c": [0.5, 0.4]}]},
+  {"sec": 4, "layout": "full", "src": [{"clip": "demo/clip3.mp4", "t": 3, "c": [0.5, 0.4]}]}
+ ]
+}

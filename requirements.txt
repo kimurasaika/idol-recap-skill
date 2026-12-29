@@ -1,0 +1,5 @@
+numpy
+pillow>=10.1
+fonttools
+opencv-python-headless
+librosa  # optional: better beat times
